@@ -1,0 +1,6 @@
+.build*/
+.packages/
+.swift-cache/
+*.log
+.DS_Store
+xcuserdata/
